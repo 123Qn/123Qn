@@ -12,7 +12,7 @@ I'm looking for **IT Support / Help Desk** or **Graduate Software Developer** ro
 | Project | What it is | Stack |
 |---|---|---|
 | [OnMyWay](https://getonmyway.app) | Social travel platform: share trips as routes of stops on a map *(in development)* | React Native, Express.js, PostgreSQL, AWS S3/RDS, Nginx |
-| Go Drivin (capstone) | Third-party booking and location-based offers for an Australian self-drive travel company | Python, React Native, Google Maps SDK |
+| [Go Drivin (capstone)](https://www.youtube.com/watch?v=qdH6aUE7pmQ) | Third-party booking and location-based offers for an Australian self-drive travel company | Python, React Native, Google Maps SDK |
 | [B2C Store](https://github.com/123Qn/B2C-store) | Full-stack e-commerce app with CI/CD and end-to-end tests ([demo](https://b2-c-store-web.vercel.app/)) | Next.js, TypeScript, Prisma, PostgreSQL, Playwright |
 | [EV Charging Route Planner](https://github.com/123Qn/EV_Charging) | Finds charging stations and the cheapest, shortest route between suburbs | C++, Dijkstra, weighted graphs |
 
